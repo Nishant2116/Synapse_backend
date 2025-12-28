@@ -1,0 +1,23 @@
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Django
+db.sqlite3
+local_settings.py
+
+# Env
+.env
+
+# Virtual Environment
+venv/
+env/
+
+# OS
+.DS_Store
+
+# User uploads
+uploads/
+media/

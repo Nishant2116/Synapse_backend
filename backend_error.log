@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/Users/nishant/Desktop/endtoend/Backend/chat/views.py", line 33, in post
+    answer, cypher = answer_question(question, session_id, file_id)
+  File "/Users/nishant/Desktop/endtoend/Backend/chat/services.py", line 251, in answer_question
+    answer, cypher = run_agent(question, chat_history, file_id=file_id)
+  File "/Users/nishant/Desktop/endtoend/Backend/Agents/agent.py", line 137, in run_agent
+    result = graph.invoke(
+  File "/Users/nishant/Desktop/endtoend/Backend/venv/lib/python3.9/site-packages/langgraph/pregel/main.py", line 3085, in invoke
+    for chunk in self.stream(
+  File "/Users/nishant/Desktop/endtoend/Backend/venv/lib/python3.9/site-packages/langgraph/pregel/main.py", line 2702, in stream
+    raise GraphRecursionError(msg)
+langgraph.errors.GraphRecursionError: Recursion limit of 15 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/GRAPH_RECURSION_LIMIT

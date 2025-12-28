@@ -1,0 +1,14 @@
+
+django
+djangorestframework
+django-cors-headers
+neo4j
+groq
+pandas
+sentence-transformers
+PyPDF2
+python-dotenv
+langgraph
+langchain
+langchain-groq
+langchain-community
